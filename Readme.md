@@ -1,7 +1,8 @@
 # Личный проект «Кекстаграм»
 
+
 * Студент: [Сона Тууви](https://up.htmlacademy.ru/javascript-individual/2/user/2609533).
-* Наставник: `Неизвестно`.
+* Наставник: [Алексей Васильев](https://htmlacademy.ru/profile/id1353249).
 
 ---
 
